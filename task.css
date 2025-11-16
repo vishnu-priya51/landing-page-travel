@@ -1,0 +1,30 @@
+body{
+    margin: 0px;
+    padding: 0px;
+}header{
+   display: flex;
+   justify-content: center;
+   background-color:coral;
+   color: white;
+}
+.ctn{
+    display: flex;
+   /* justify-content: center; */
+   margin-top: 40px;
+   margin-left: 40px;
+   text-align:left;
+   
+
+}
+img{
+    width: 200px;
+    height: 200px;
+    border-radius: 20px ;
+}
+.ctn2{
+    margin-left: 40px;
+}
+
+p{
+    max-width:500px;
+}
